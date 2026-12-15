@@ -51,6 +51,7 @@
             <plugin>
                 <groupId>org.graalvm.buildtools</groupId>
                 <artifactId>native-maven-plugin</artifactId>
+                <version>${native-maven-plugin.version}</version>
                 <configuration>
                     <buildArgs>
                         <buildArg>-H:+AddAllCharsets</buildArg>
@@ -60,6 +61,7 @@
             <plugin>
                 <groupId>org.springframework.boot</groupId>
                 <artifactId>spring-boot-maven-plugin</artifactId>
+                <configuration><mainClass>com.game1.Game1Application</mainClass></configuration>
                 <version>${spring.boot.version}</version>
                 <executions>
                     <execution>

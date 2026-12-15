@@ -31,7 +31,7 @@ orm:
 
 net:
   id: netConfig
-  protocol-location: protocol.xml
+  protocol-locations: [protocol.xml]
   code-languages: 0
   fold-protocol: true
 

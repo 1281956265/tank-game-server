@@ -72,4 +72,5 @@ export_presets.cfg
 data_*/
 
 common/src/main/gen/
-common/src/main/resources/json/
+common/src/main/resources/excel/
+

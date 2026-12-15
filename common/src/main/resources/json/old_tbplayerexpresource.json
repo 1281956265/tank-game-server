@@ -1,0 +1,492 @@
+[
+  {
+    "playerLevel": 1,
+    "exp": 10,
+    "gold": 500,
+    "gem": 0,
+    "diamond": 100
+  },
+  {
+    "playerLevel": 2,
+    "exp": 50,
+    "gold": 1274,
+    "gem": 0,
+    "diamond": 101
+  },
+  {
+    "playerLevel": 3,
+    "exp": 83,
+    "gold": 2202,
+    "gem": 541,
+    "diamond": 102
+  },
+  {
+    "playerLevel": 4,
+    "exp": 142,
+    "gold": 2936,
+    "gem": 541,
+    "diamond": 103
+  },
+  {
+    "playerLevel": 5,
+    "exp": 228,
+    "gold": 4060,
+    "gem": 643,
+    "diamond": 104
+  },
+  {
+    "playerLevel": 6,
+    "exp": 343,
+    "gold": 4872,
+    "gem": 1286,
+    "diamond": 105
+  },
+  {
+    "playerLevel": 7,
+    "exp": 486,
+    "gold": 6146,
+    "gem": 1470,
+    "diamond": 106
+  },
+  {
+    "playerLevel": 8,
+    "exp": 658,
+    "gold": 7024,
+    "gem": 1470,
+    "diamond": 107
+  },
+  {
+    "playerLevel": 9,
+    "exp": 861,
+    "gold": 7488,
+    "gem": 1640,
+    "diamond": 108
+  },
+  {
+    "playerLevel": 10,
+    "exp": 1094,
+    "gold": 8424,
+    "gem": 2460,
+    "diamond": 109
+  },
+  {
+    "playerLevel": 11,
+    "exp": 1114,
+    "gold": 8883,
+    "gem": 2697,
+    "diamond": 110
+  },
+  {
+    "playerLevel": 12,
+    "exp": 1306,
+    "gold": 9870,
+    "gem": 2697,
+    "diamond": 111
+  },
+  {
+    "playerLevel": 13,
+    "exp": 1512,
+    "gold": 10350,
+    "gem": 2925,
+    "diamond": 112
+  },
+  {
+    "playerLevel": 14,
+    "exp": 1731,
+    "gold": 11385,
+    "gem": 2925,
+    "diamond": 113
+  },
+  {
+    "playerLevel": 15,
+    "exp": 1962,
+    "gold": 11858,
+    "gem": 4184,
+    "diamond": 114
+  },
+  {
+    "playerLevel": 16,
+    "exp": 2206,
+    "gold": 12936,
+    "gem": 4184,
+    "diamond": 115
+  },
+  {
+    "playerLevel": 17,
+    "exp": 2461,
+    "gold": 13428,
+    "gem": 4456,
+    "diamond": 116
+  },
+  {
+    "playerLevel": 18,
+    "exp": 2729,
+    "gold": 14547,
+    "gem": 4456,
+    "diamond": 117
+  },
+  {
+    "playerLevel": 19,
+    "exp": 3009,
+    "gold": 15041,
+    "gem": 4720,
+    "diamond": 118
+  },
+  {
+    "playerLevel": 20,
+    "exp": 3300,
+    "gold": 16198,
+    "gem": 4720,
+    "diamond": 119
+  },
+  {
+    "playerLevel": 21,
+    "exp": 3354,
+    "gold": 16702,
+    "gem": 4972,
+    "diamond": 120
+  },
+  {
+    "playerLevel": 22,
+    "exp": 3588,
+    "gold": 17895,
+    "gem": 4972,
+    "diamond": 121
+  },
+  {
+    "playerLevel": 23,
+    "exp": 3827,
+    "gold": 18405,
+    "gem": 5216,
+    "diamond": 122
+  },
+  {
+    "playerLevel": 24,
+    "exp": 4070,
+    "gold": 19632,
+    "gem": 5216,
+    "diamond": 123
+  },
+  {
+    "playerLevel": 25,
+    "exp": 4318,
+    "gold": 20144,
+    "gem": 6820,
+    "diamond": 124
+  },
+  {
+    "playerLevel": 26,
+    "exp": 4569,
+    "gold": 21403,
+    "gem": 6820,
+    "diamond": 125
+  },
+  {
+    "playerLevel": 27,
+    "exp": 4825,
+    "gold": 21930,
+    "gem": 7105,
+    "diamond": 126
+  },
+  {
+    "playerLevel": 28,
+    "exp": 5085,
+    "gold": 23220,
+    "gem": 7105,
+    "diamond": 127
+  },
+  {
+    "playerLevel": 29,
+    "exp": 5348,
+    "gold": 23742,
+    "gem": 7385,
+    "diamond": 128
+  },
+  {
+    "playerLevel": 30,
+    "exp": 5616,
+    "gold": 25061,
+    "gem": 7385,
+    "diamond": 129
+  },
+  {
+    "playerLevel": 31,
+    "exp": 5772,
+    "gold": 25593,
+    "gem": 7660,
+    "diamond": 130
+  },
+  {
+    "playerLevel": 32,
+    "exp": 6083,
+    "gold": 26940,
+    "gem": 7660,
+    "diamond": 131
+  },
+  {
+    "playerLevel": 33,
+    "exp": 6400,
+    "gold": 27500,
+    "gem": 7930,
+    "diamond": 132
+  },
+  {
+    "playerLevel": 34,
+    "exp": 6723,
+    "gold": 28875,
+    "gem": 7930,
+    "diamond": 133
+  },
+  {
+    "playerLevel": 35,
+    "exp": 7052,
+    "gold": 29421,
+    "gem": 9828,
+    "diamond": 134
+  },
+  {
+    "playerLevel": 36,
+    "exp": 7387,
+    "gold": 30822,
+    "gem": 9828,
+    "diamond": 135
+  },
+  {
+    "playerLevel": 37,
+    "exp": 7728,
+    "gold": 31372,
+    "gem": 10134,
+    "diamond": 136
+  },
+  {
+    "playerLevel": 38,
+    "exp": 8075,
+    "gold": 32798,
+    "gem": 10134,
+    "diamond": 137
+  },
+  {
+    "playerLevel": 39,
+    "exp": 8428,
+    "gold": 33373,
+    "gem": 10434,
+    "diamond": 138
+  },
+  {
+    "playerLevel": 40,
+    "exp": 8786,
+    "gold": 34824,
+    "gem": 10434,
+    "diamond": 139
+  },
+  {
+    "playerLevel": 41,
+    "exp": 8836,
+    "gold": 35400,
+    "gem": 10734,
+    "diamond": 140
+  },
+  {
+    "playerLevel": 42,
+    "exp": 9177,
+    "gold": 36875,
+    "gem": 10734,
+    "diamond": 141
+  },
+  {
+    "playerLevel": 43,
+    "exp": 9522,
+    "gold": 36875,
+    "gem": 10734,
+    "diamond": 142
+  },
+  {
+    "playerLevel": 44,
+    "exp": 9872,
+    "gold": 38948,
+    "gem": 11022,
+    "diamond": 143
+  },
+  {
+    "playerLevel": 45,
+    "exp": 10226,
+    "gold": 38948,
+    "gem": 12859,
+    "diamond": 144
+  },
+  {
+    "playerLevel": 46,
+    "exp": 10585,
+    "gold": 38948,
+    "gem": 12859,
+    "diamond": 145
+  },
+  {
+    "playerLevel": 47,
+    "exp": 10948,
+    "gold": 39520,
+    "gem": 13188,
+    "diamond": 146
+  },
+  {
+    "playerLevel": 48,
+    "exp": 11315,
+    "gold": 39520,
+    "gem": 13188,
+    "diamond": 147
+  },
+  {
+    "playerLevel": 49,
+    "exp": 11687,
+    "gold": 39520,
+    "gem": 13188,
+    "diamond": 148
+  },
+  {
+    "playerLevel": 50,
+    "exp": 12063,
+    "gold": 40092,
+    "gem": 13517,
+    "diamond": 149
+  },
+  {
+    "playerLevel": 51,
+    "exp": 12616,
+    "gold": 40092,
+    "gem": 13517,
+    "diamond": 150
+  },
+  {
+    "playerLevel": 52,
+    "exp": 12488,
+    "gold": 40092,
+    "gem": 13517,
+    "diamond": 151
+  },
+  {
+    "playerLevel": 53,
+    "exp": 12846,
+    "gold": 40638,
+    "gem": 13839,
+    "diamond": 152
+  },
+  {
+    "playerLevel": 54,
+    "exp": 13207,
+    "gold": 40638,
+    "gem": 13839,
+    "diamond": 153
+  },
+  {
+    "playerLevel": 55,
+    "exp": 13571,
+    "gold": 40638,
+    "gem": 15816,
+    "diamond": 154
+  },
+  {
+    "playerLevel": 56,
+    "exp": 13939,
+    "gold": 41184,
+    "gem": 16176,
+    "diamond": 155
+  },
+  {
+    "playerLevel": 57,
+    "exp": 14309,
+    "gold": 41184,
+    "gem": 16176,
+    "diamond": 156
+  },
+  {
+    "playerLevel": 58,
+    "exp": 14683,
+    "gold": 41184,
+    "gem": 16176,
+    "diamond": 157
+  },
+  {
+    "playerLevel": 59,
+    "exp": 15059,
+    "gold": 41730,
+    "gem": 16536,
+    "diamond": 158
+  },
+  {
+    "playerLevel": 60,
+    "exp": 15439,
+    "gold": 41730,
+    "gem": 16536,
+    "diamond": 159
+  },
+  {
+    "playerLevel": 61,
+    "exp": 17988,
+    "gold": 41730,
+    "gem": 16536,
+    "diamond": 160
+  },
+  {
+    "playerLevel": 62,
+    "exp": 18539,
+    "gold": 42224,
+    "gem": 16888,
+    "diamond": 161
+  },
+  {
+    "playerLevel": 63,
+    "exp": 19097,
+    "gold": 42224,
+    "gem": 16888,
+    "diamond": 162
+  },
+  {
+    "playerLevel": 64,
+    "exp": 19664,
+    "gold": 42224,
+    "gem": 16888,
+    "diamond": 163
+  },
+  {
+    "playerLevel": 65,
+    "exp": 20238,
+    "gold": 42744,
+    "gem": 17232,
+    "diamond": 164
+  },
+  {
+    "playerLevel": 66,
+    "exp": 20819,
+    "gold": 42744,
+    "gem": 17232,
+    "diamond": 165
+  },
+  {
+    "playerLevel": 67,
+    "exp": 21408,
+    "gold": 42744,
+    "gem": 17232,
+    "diamond": 166
+  },
+  {
+    "playerLevel": 68,
+    "exp": 22004,
+    "gold": 42744,
+    "gem": 17232,
+    "diamond": 167
+  },
+  {
+    "playerLevel": 69,
+    "exp": 22607,
+    "gold": 42744,
+    "gem": 17232,
+    "diamond": 168
+  },
+  {
+    "playerLevel": 70,
+    "exp": 0,
+    "gold": 42744,
+    "gem": 17232,
+    "diamond": 169
+  }
+]

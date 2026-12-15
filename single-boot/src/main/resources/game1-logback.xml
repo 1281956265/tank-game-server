@@ -1,0 +1,7 @@
+<configuration>
+    <appender name="console" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder><pattern>%d{HH:mm:ss} %-5level %logger{18} %msg%n</pattern></encoder>
+    </appender>
+    <logger name="com.zfoo.net.router.Router" level="WARN"/>
+    <root level="WARN"><appender-ref ref="console"/></root>
+</configuration>

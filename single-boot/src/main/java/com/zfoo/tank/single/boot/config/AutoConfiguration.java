@@ -13,6 +13,9 @@
 package com.zfoo.tank.single.boot.config;
 
 import com.zfoo.net.config.model.NetConfig;
+import com.zfoo.net.router.Router;
+import com.zfoo.storage.StorageContext;
+import com.zfoo.storage.manager.StorageManager;
 import com.zfoo.orm.config.OrmConfig;
 import com.zfoo.storage.config.StorageConfig;
 import com.zfoo.tank.common.cfg.LuBanConfig;
@@ -26,6 +29,23 @@ import org.springframework.core.env.Environment;
  */
 @Configuration
 public class AutoConfiguration {
+
+    @Bean
+    public Router router() {
+        return new Router();
+    }
+
+    @Bean
+    public StorageManager storageManager(StorageConfig config) {
+        var manager = new StorageManager();
+        manager.setStorageConfig(config);
+        return manager;
+    }
+
+    @Bean
+    public StorageContext storageContext() {
+        return new StorageContext();
+    }
 
     @Bean
     public StorageConfig storageConfig(Environment environment) {

@@ -31,6 +31,7 @@ public class PlayerEntity implements IEntity<Long> {
 
     @Id
     private long id;
+    @com.zfoo.orm.anno.Version
     private long vs;
 
 
@@ -71,17 +72,6 @@ public class PlayerEntity implements IEntity<Long> {
     public Long id() {
         return id;
     }
-
-    @Override
-    public void svs(long vs) {
-        this.vs = vs;
-    }
-
-    @Override
-    public long gvs() {
-        return vs;
-    }
-
 
     public long getId() {
         return id;

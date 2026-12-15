@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<protocols>
+    <module id="1" name="common">
+        <protocol location="com.zfoo.net.packet.common.Heartbeat"/>
+        <protocol location="com.game1.protocol.GuestLoginRequest"/>
+        <protocol location="com.game1.protocol.ReadProfileRequest"/>
+        <protocol location="com.game1.protocol.SaveProfileRequest"/>
+        <protocol location="com.game1.protocol.SubmitScoreRequest"/>
+        <protocol location="com.game1.protocol.LeaderboardRequest"/>
+        <protocol location="com.game1.protocol.ProfileResponse"/>
+        <protocol location="com.game1.protocol.LeaderboardResponse"/>
+        <protocol location="com.game1.protocol.RankEntry"/>
+        <protocol location="com.game1.protocol.FailureResponse"/>
+    </module>
+</protocols>
